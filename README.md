@@ -5,11 +5,11 @@ HR and payroll compliance, workers' compensation, safety programs, operations an
 - 29 years at a Central Valley, California private security corporation, from patrol guard to executive leadership
 - Holds the ASIS CPP® (valid through Apr 30, 2027) and PSP® (valid through Dec 31, 2027) board certifications, the SHRM-SCP, and the SHRM California Law HR and People Analytics Specialty Credentials
 - U.S. Navy veteran (USS John F. Kennedy, CV-67)
-- Fresno, California (Open to remote work, travel, and/or relocating to the greater Sacramento area)
+- Fresno, California. Open to remote, hybrid, in-person, contract, temporary, part-time and temp-to-hire work.
 
 ## Portfolio
 
-**[17 interactive prototypes on fictional or redacted data](https://garymgannon-creator.github.io/garygannon-portfolio/)**: workplace violence prevention readiness (Labor Code 6401.9), wage-and-hour screening, workers' compensation, multi-employer coordination, shift-change readiness, and human-in-command AI, including a register that treats every caught AI error as a good catch.
+**[18 interactive prototypes on fictional or redacted data](https://garymgannon-creator.github.io/garygannon-portfolio/)**: workplace violence prevention readiness (Labor Code 6401.9), wage-and-hour screening, workers' compensation, multi-employer coordination, shift-change readiness, and human-in-command AI, including a register that treats every caught AI error as a good catch.
 
 Portfolio work, not client deployments. Each page states its limits and requires human review. Not legal advice or compliance certification.
 
