@@ -17,4 +17,4 @@ Portfolio work, not client deployments. Each page states its limits and requires
 
 gary.m.gannon@gmail.com · [LinkedIn](https://linkedin.com/in/ggmbacpp)
 
-Availability: scheduled calls and project work by appointment. Remote nationwide; in person across California; open to travel assignments. Relocating to the greater Sacramento, California area; open to remote, hybrid, in-person, contract, temporary, part-time and temp-to-hire work.
+Availability: scheduled calls and project work by appointment. Remote nationwide; in person across California; open to travel assignments. Open to remote, hybrid, in-person, contract, temporary, part-time and temp-to-hire work.
