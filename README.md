@@ -9,7 +9,7 @@ HR and payroll compliance, workers' compensation, safety programs, operations an
 
 ## Portfolio
 
-**[18 interactive prototypes on fictional or redacted data](https://garymgannon-creator.github.io/garygannon-portfolio/)**: workplace violence prevention readiness (Labor Code 6401.9), wage-and-hour screening, workers' compensation, multi-employer coordination, shift-change readiness, and human-in-command AI, including a register that treats every caught AI error as a good catch.
+**[23 interactive prototypes on fictional or redacted data](https://garymgannon-creator.github.io/garygannon-portfolio/)**: workplace violence prevention readiness (Labor Code 6401.9), wage-and-hour screening, pay data reporting (Government Code 12999), workers' compensation, multi-employer coordination, shift-change readiness, a California private security (PPO) suite, and human-in-command AI, including a register that treats every caught AI error as a good catch and a readiness record for automated employment decisions.
 
 Portfolio work, not client deployments. Each page states its limits and requires human review. Not legal advice or compliance certification.
 
